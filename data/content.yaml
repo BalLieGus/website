@@ -164,6 +164,11 @@ Diplomas:
   - Windows Server 2008-2012, Exchange 2010-2013
   - European driving license B
 
+DiplomaLinks:
+  - Icon: fas fa-certificate
+    Title: Microsoft Transcript
+    URL: https://learn.microsoft.com/en-us/users/maartenballiere-7595/transcript
+
 Interests:
   - Family & friends
   - Traveling
