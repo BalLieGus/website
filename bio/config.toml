@@ -1,0 +1,30 @@
+baseURL = "/"
+languageCode = "en"
+title = "Maarten Balliere | Cloud Architect & Engineer"
+theme = "almeida-cv"
+disableKinds = ["page", "section", "taxonomy", "term", "RSS", "sitemap"]
+
+[params]
+  colorPrimary = "#1a8e46"
+  colorSecondary = "#989898"
+  colorPageBackground = "#fff"
+  colorRightColumnBackground = "#cfe8d6"
+  colorRightColumnHeadingText = "#143d22"
+  colorRightColumnBodyText = "#143d22"
+  colorRightColumnIconPrimary = "#fff"
+  colorRightColumnIconBackground = "#1a8e46"
+  colorIconPrimary = "#fff"
+  colorIconBackground = "#1a8e46"
+  colorLight = "#fff"
+  colorDark = "#737374"
+  pages = 2
+  swapColumns = false
+  footerNote = " "
+  enableMetaTags = true
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      # Allow raw HTML (e.g. <br>, <a>) in profile YAML processed by markdownify.
+      # Content is fully owner-authored; no user-generated input is rendered.
+      unsafe = true
