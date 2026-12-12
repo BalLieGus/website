@@ -11,9 +11,9 @@ BasicInfo:
     - Icon: fab fa-linkedin-in
       Info: <a href="https://www.linkedin.com/in/maartenballiere/" target="_blank">LinkedIn Profile</a>
     - Icon: fab fa-github
-      Info: <a href="https://github.com/BalLieGus" target="_blank">GitHub (BalLieGus)</a>
-    - Icon: fas fa-globe
-      Info: <a href="https://www.balliegus.be" target="_blank">balliegus.be</a>
+      Info: <a href="https://github.com/balliere" target="_blank">GitHub (balliere)</a>
+    - Icon: fas fa-building
+      Info: <a href="https://www.balliegus.be" target="_blank">BalLieGus</a> (<a href="https://github.com/BalLieGus" target="_blank">GitHub</a>)
     - Icon: fas fa-map-marker-alt
       Info: <a href="https://www.google.com/maps/place/Kortemark" target="_blank">Kortemark, Belgium</a>
 
@@ -43,10 +43,10 @@ Highlights:
     Description: Highly customer-facing, delivering workshops, supporting presales activities, designing Azure service portfolios and training colleagues.
 
 Experience:
-  - Employer: Freelance
+  - Employer: <a href="https://www.balliegus.be" target="_blank">BalLieGus</a>
     Place: Kortemark, Belgium
     Positions:
-      - Title: Cloud Architect & Engineer
+      - Title: Cloud Architect & Engineer (freelance)
         Date: 2026 - Present
         Details:
           - Supporting organizations through long-term engagements as well as short assessments, reviews, training and cloud strategy advisory
