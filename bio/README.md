@@ -1,6 +1,6 @@
 # Maarten Balliere: online CV
 
-Personal bio/CV website built with [Hugo](https://gohugo.io/) and the [almeida-cv](https://github.com/ineesalmeida/almeida-cv) theme (MIT). Structure based on [jtracey93/bio](https://github.com/jtracey93/bio).
+Personal bio/CV website built with [Hugo](https://gohugo.io/) and the [almeida-cv](https://github.com/ineesalmeida/almeida-cv) theme (MIT).
 
 ## Prerequisites
 
