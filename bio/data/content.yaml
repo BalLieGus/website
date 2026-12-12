@@ -1,0 +1,176 @@
+BasicInfo:
+  FirstName: Maarten
+  LastName: Balliere
+  SubTitle: "Cloud Architect & Engineer — Azure, DevOps & Infrastructure-as-Code"
+  Photo: img/avatar.png
+  Contacts:
+    - Icon: fas fa-envelope
+      Info: <a href="mailto:maarten@balliegus.be">maarten@balliegus.be</a>
+    - Icon: fas fa-phone
+      Info: <a href="tel:+32497044992">+32 497 04 49 92</a>
+    - Icon: fab fa-linkedin-in
+      Info: <a href="https://www.linkedin.com/in/maartenballiere/" target="_blank">LinkedIn Profile</a>
+    - Icon: fab fa-github
+      Info: <a href="https://github.com/balliere" target="_blank">GitHub (balliere)</a>
+    - Icon: fas fa-building
+      Info: <a href="https://www.balliegus.be" target="_blank">BalLieGus</a> (<a href="https://github.com/BalLieGus" target="_blank">GitHub</a>)
+    - Icon: fas fa-map-marker-alt
+      Info: <a href="https://www.google.com/maps/place/Kortemark" target="_blank">Kortemark, Belgium</a>
+
+Profile: |
+  Ambitious Cloud Architect focused on delivering impactful Azure solutions and driving digital transformation for enterprise clients. Valued for a proactive approach, commitment to client success, and experience in guiding cloud adoption.
+
+  <br>
+
+  Over 15 years in IT, growing from system administration and Windows Server, Active Directory and Exchange migrations into the Microsoft cloud: Entra ID, Exchange Online and Microsoft Azure. Today I design and build Azure platforms and workload infrastructure with Bicep Infrastructure-as-Code and CI/CD on Azure DevOps and GitHub, and support organizations through long-term engagements as well as short assessments, reviews, training and cloud strategy advisory.
+
+  <br>
+
+  Central values are ownership, responsibility, being value- and purpose-driven, people, entrepreneurship and creativity.
+
+Highlights:
+  - Icon: fas fa-cloud
+    Title: Azure cloud adoption
+    Description: Guiding medium and large enterprise clients through their cloud adoption journey, from strategy and architecture workshops to deploying and migrating workloads into well-governed Azure environments.
+  - Icon: fas fa-code
+    Title: Infrastructure-as-Code & CI/CD
+    Description: Designing and delivering reusable Bicep modules and CI/CD pipelines on Azure DevOps and GitHub.
+  - Icon: fas fa-random
+    Title: Mergers & carve-outs
+    Description: Leading carve-out and merger projects, from Windows Server, Active Directory, Exchange and SQL migrations to separating cloud environments.
+  - Icon: fas fa-chalkboard-teacher
+    Title: Workshops, presales & training
+    Description: Highly customer-facing, delivering workshops, supporting presales activities, designing Azure service portfolios and training colleagues.
+
+Experience:
+  - Employer: <a href="https://www.balliegus.be" target="_blank">BalLieGus</a>
+    Place: Wherever it takes me
+    Positions:
+      - Title: Cloud Architect & Engineer (freelance)
+        Date: 2026 - Present
+        Details:
+          - Supporting organizations through long-term engagements as well as short assessments, reviews, training and cloud strategy advisory
+          - Focusing on Azure Cloud, DevOps, infrastructure(-as-Code) and architecture
+        Badges:
+          - Azure
+          - Bicep
+          - Azure DevOps
+          - GitHub
+          - Architecture
+
+  - Employer: Arxus
+    Place: Belgium
+    Positions:
+      - Title: Cloud Solution Architect
+        Date: 2023 - 2025
+        Details:
+          - Guide medium and large enterprise clients in their cloud adoption journey, designing solutions and strategies
+          - Highly customer-facing role, delivering workshops and supporting presales activities
+          - Deploying and migrating resources using Bicep IaC on Azure DevOps and GitHub
+          - Leading carve-outs
+          - Develop and deliver reusable Bicep modules and CI/CD pipelines
+        Badges:
+          - Azure
+          - Bicep
+          - Azure DevOps
+          - GitHub
+          - Pre-Sales
+
+  - Employer: Savaco
+    Place: Belgium
+    Positions:
+      - Title: Project Engineer → Technology Specialist → Azure Technology Expert
+        Date: 2011 - 2023
+        Details:
+          - Started as a Project Engineer focusing on Windows Server, Active Directory, Exchange and SQL migrations, including merger and carve-out projects
+          - Transitioned into cloud technologies such as Entra ID and Exchange Online, progressing to Technology Specialist and later Azure Technology Expert
+          - Helped design Azure service portfolios, trained colleagues and supported presales activities
+          - Deployed Azure environments and contributed to application modernization initiatives using PaaS services
+        Badges:
+          - Azure
+          - Entra ID
+          - Exchange
+          - Windows Server
+          - Active Directory
+
+  - Employer: MMPCS
+    Place: Belgium
+    Positions:
+      - Title: System Engineer
+        Date: 2010 - 2011
+        Details:
+          - Provided IT support and managed Windows Server, Exchange and SBS migrations for multiple small retail businesses
+          - Handled 1st and 2nd line support and oversaw internal IT operations
+        Badges:
+          - Windows Server
+          - Exchange
+
+  - Employer: TH Group
+    Place: Belgium
+    Positions:
+      - Title: System Administrator
+        Date: 2008 - 2010
+        Details:
+          - Internal system administrator for a network of 13 truck dealerships across Belgium
+          - Provided 1st and 2nd line support while managing server administration tasks, ensuring reliable IT operations across all locations
+
+  - Employer: Various student jobs
+    Place: Belgium
+    Positions:
+      - Title: Restaurants and metal construction
+        Date: Before 2008
+        Details:
+          - Gained a strong work ethic and developed valuable social skills
+
+Education:
+  - Course: Network Administrator
+    Place: Syntra West, Roeselare
+    Date: 2007 - 2008
+  - Course: "Secondary School: Informaticabeheer"
+    Place: Sint-Jozefscollege, Torhout
+    Date: 2005 - 2007
+
+Skills:
+  - Family: Cloud Platforms
+    Items:
+      - Microsoft Azure
+      - Azure landing zones
+      - Azure governance
+      - Microsoft Entra ID
+  - Family: Infrastructure-as-Code & DevOps
+    Items:
+      - Bicep
+      - Azure DevOps
+      - GitHub Actions
+      - CI/CD pipelines
+  - Family: Microsoft Infrastructure
+    Items:
+      - Windows Server & Active Directory
+      - Exchange & Exchange Online
+      - Migrations, mergers & carve-outs
+
+Languages:
+  - Name: Dutch
+    Level: Native
+  - Name: English
+    Level: Advanced
+  - Name: French
+    Level: Intermediate
+
+Diplomas:
+  - "Microsoft Azure: AZ-104, AZ-305, AZ-500, AZ-700"
+  - "Microsoft Identity and Access Administrator: SC-300"
+  - Various Microsoft Applied Skills
+  - Windows Server 2008-2012, Exchange 2010-2013
+  - European driving license B
+
+DiplomaLinks:
+  - Icon: fas fa-certificate
+    Title: Microsoft Transcript
+    URL: https://learn.microsoft.com/en-us/users/maartenballiere-7595/transcript
+
+Interests:
+  - Family & friends
+  - Traveling
+  - Cars & motorsport (road trips and track days)
+  - Enduro mountain biking
