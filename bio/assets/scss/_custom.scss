@@ -400,9 +400,9 @@
         left: auto;
         transform: none;
         clip-path: none;
-        width: 20rem;
-        height: 20rem;
-        max-width: 100%;
+        width: min(20rem, 100%);
+        height: auto;
+        aspect-ratio: 1 / 1;
         margin: 0;
         flex-shrink: 0;
         border-radius: 50%;
