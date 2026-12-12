@@ -168,6 +168,9 @@ DiplomaLinks:
   - Icon: fas fa-certificate
     Title: Microsoft Transcript
     URL: https://learn.microsoft.com/en-us/users/maartenballiere-7595/transcript
+  - Icon: fab fa-superpowers
+    Title: Credly Profile
+    URL: https://www.credly.com/users/maarten-balliere
 
 Interests:
   - Family & friends
