@@ -1,5 +1,6 @@
-name: Deploy Hugo site to GitHub Pages
+name: Deploy site to GitHub Pages
 
+# Publishes the static website at / and the Hugo CV site (bio/) at /bio/.
 on:
   push:
     branches: [main]
@@ -28,11 +29,17 @@ jobs:
       - id: pages
         uses: actions/configure-pages@v5
 
-      - run: hugo --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
+      - name: Assemble site
+        run: |
+          mkdir -p _site
+          cp -r index.html CNAME assets _site/
+          hugo --source bio --minify \
+            --baseURL "${{ steps.pages.outputs.base_url }}/bio/" \
+            --destination "$GITHUB_WORKSPACE/_site/bio"
 
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: ./public
+          path: ./_site
 
   deploy:
     environment:

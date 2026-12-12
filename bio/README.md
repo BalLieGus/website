@@ -1,4 +1,4 @@
-# Maarten Balliere: bio
+# Maarten Balliere: online CV
 
 Personal bio/CV website built with [Hugo](https://gohugo.io/) and the [almeida-cv](https://github.com/ineesalmeida/almeida-cv) theme (MIT). Structure based on [jtracey93/bio](https://github.com/jtracey93/bio).
 
@@ -111,18 +111,7 @@ This compiles the site into the `public/` directory. A zero exit code confirms t
 
 ## Deployment
 
-Deployment is fully automated via GitHub Actions. On every push to `main` (and on manual `workflow_dispatch`), the workflow:
-
-1. Checks out the repository
-2. Installs Hugo Extended
-3. Runs `hugo --minify` with the GitHub Pages base URL
-4. Deploys the built site to GitHub Pages
-
-The `CI - Hugo Build Check` workflow also builds the site on every pull request.
-
-### Custom domain
-
-Add the domain in **Settings → Pages → Custom domain** (e.g. `bio.balliegus.be`) and create a `CNAME` DNS record pointing to `balliegus.github.io`. Also add a `static/CNAME` file containing the domain so it survives redeploys. The base URL is picked up automatically from the Pages configuration.
+This folder is part of the `BalLieGus/website` repo and is served at [www.balliegus.be/bio/](https://www.balliegus.be/bio/). The repo-level `.github/workflows/deploy.yml` builds it with `hugo --source bio` into `/bio/` next to the homepage on every push to `main`. Run Hugo commands from the repo root with `--source bio`, or from inside this folder.
 
 ## Export to PDF
 

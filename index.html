@@ -3,10 +3,13 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="BalLieGus BV - Freelance Cloud Solution Architect specializing in Azure, IaC, Microsoft 365, and Windows Infrastructure.">
+    <meta name="description" content="BalLieGus - Freelance Cloud Architect & Engineer specializing in Azure, IaC, Microsoft 365, and Windows Infrastructure.">
     <meta name="author" content="Maarten Balliere">
-    <title>Maarten Balliere | Cloud Solution Architect</title>
+    <title>Maarten Balliere | Cloud Architect &amp; Engineer</title>
     <link rel="icon" type="image/svg+xml" href="assets/imgs/logo.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500&family=Roboto:wght@300;400;500&display=swap">
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -14,7 +17,7 @@
     <nav class="navbar" id="navbar">
         <div class="container nav-container">
             <a class="nav-logo" href="#home">
-                <img src="assets/imgs/logo.svg" alt="BalLieGus" width="40" height="40">
+                <img src="assets/imgs/logo.svg" alt="BalLieGus" width="36" height="36">
                 <span>BalLieGus</span>
             </a>
             <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
@@ -23,138 +26,151 @@
                 <span></span>
             </button>
             <ul class="nav-menu" id="nav-menu">
-                <li><a class="nav-link" href="#home">Home</a></li>
                 <li><a class="nav-link" href="#about">About</a></li>
                 <li><a class="nav-link" href="#services">Services</a></li>
                 <li><a class="nav-link" href="#contact">Contact</a></li>
+                <li><a class="nav-link" href="bio/">CV</a></li>
             </ul>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="container hero-content">
-            <p class="hero-greeting">Hello, I'm</p>
-            <h1 class="hero-title">Maarten Balliere</h1>
-            <p class="hero-subtitle">Cloud Solution Architect</p>
-            <div class="hero-actions">
-                <a href="#services" class="btn btn-primary">My Services</a>
-                <a href="#contact" class="btn btn-outline">Get In Touch</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section class="section" id="about">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">About Me</h2>
-                <p class="section-subtitle">Who I am and what I bring to the table</p>
-            </div>
-            <div class="about-grid">
-                <div class="about-image">
-                    <img src="assets/imgs/man.png" alt="Maarten Balliere">
-                </div>
-                <div class="about-text">
-                    <p>I'm Maarten Balliere, a freelance Cloud Solution Architect with deep-rooted expertise in crafting innovative Azure solutions and orchestrating seamless Windows Server migrations.</p>
-                    <p>My journey extends beyond traditional server architectures. I specialize in Bicep, the language of choice for Infrastructure as Code (IaC) in the Azure ecosystem. From architecting cloud solutions to orchestrating Windows Server migrations, my goal is to empower businesses with the latest technologies and streamlined processes.</p>
-                    <p>Whether you're embarking on a cloud strategy, planning a server migration, or diving into the world of Bicep for IaC, I am here to be your trusted advisor.</p>
-                    <a href="assets/docs/CV_Maarten_Balliere.pdf" target="_blank" class="btn btn-primary">Download CV</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Services Section -->
-    <section class="section section-alt" id="services">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Services</h2>
-                <p class="section-subtitle">What I can do for your business</p>
-            </div>
-            <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-icon">
-                        <img src="assets/imgs/cloud.svg" alt="Azure" width="56" height="56">
-                    </div>
-                    <h3>Azure</h3>
-                    <p>Architect, deploy and maintain Azure infrastructures tailored to your business needs.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <img src="assets/imgs/toolbox.svg" alt="IaC & CI/CD" width="56" height="56">
-                    </div>
-                    <h3>IaC &amp; CI/CD</h3>
-                    <p>Infrastructure-as-Code with Bicep using GitHub Actions or Azure DevOps Pipelines.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <img src="assets/imgs/devices.svg" alt="Microsoft 365" width="56" height="56">
-                    </div>
-                    <h3>Microsoft 365</h3>
-                    <p>Configure, build, migrate and support companies in Microsoft 365.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <img src="assets/imgs/analytics.svg" alt="Windows Infrastructure" width="56" height="56">
-                    </div>
-                    <h3>Windows Infrastructure</h3>
-                    <p>Server migrations, administration, and ongoing infrastructure management.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CTA Section -->
-    <section class="section cta-section">
-        <div class="container cta-content">
-            <h2>Want to work together?</h2>
-            <p>I'm always open to discussing new projects and opportunities.</p>
-            <a href="mailto:maarten@balliegus.be" class="btn btn-white">Contact Me</a>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="section" id="contact">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Contact</h2>
-                <p class="section-subtitle">Let's start a conversation</p>
-            </div>
-            <div class="contact-grid">
-                <a class="contact-card" href="mailto:maarten@balliegus.be">
-                    <div class="contact-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-                    </div>
-                    <h4>Email</h4>
-                    <span>maarten@balliegus.be</span>
-                </a>
-                <a class="contact-card" href="tel:+32497044992">
-                    <div class="contact-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
-                    </div>
-                    <h4>Phone</h4>
-                    <span>+32 497 04 49 92</span>
-                </a>
-                <a class="contact-card" href="https://www.linkedin.com/in/maartenballiere/" target="_blank" rel="noopener noreferrer">
-                    <div class="contact-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-                    </div>
-                    <h4>LinkedIn</h4>
-                    <span>Maarten Balliere</span>
-                </a>
-            </div>
-            <div class="company-info">
-                <img src="assets/imgs/logo.svg" alt="BalLieGus Logo" width="100" height="100">
+    <!-- Page: same sheet layout as the CV at /bio/ -->
+    <div class="page" id="home">
+        <main class="page__main">
+            <header class="hero">
+                <img class="hero__avatar" src="assets/imgs/man.png" alt="Maarten Balliere" width="96" height="96">
                 <div>
-                    <strong>BalLieGus</strong><br>
-                    BE1032.061.291<br>
-                    Schoolwegel 6<br>
-                    8610 Kortemark (BE)
+                    <h1 class="main-heading">Maarten <span>Balliere</span></h1>
+                    <p class="sub-heading">Cloud Architect &amp; Engineer</p>
+                    <div class="hero__actions">
+                        <a href="bio/" class="btn btn-primary">View my CV</a>
+                        <a href="#contact" class="btn btn-outline">Get in touch</a>
+                    </div>
                 </div>
+            </header>
+
+            <!-- About Section -->
+            <section class="section" id="about">
+                <div class="section__heading">
+                    <h2 class="section__title">About me</h2>
+                </div>
+                <p>I'm Maarten Balliere, a freelance Cloud Architect &amp; Engineer with deep-rooted expertise in crafting innovative Azure solutions and orchestrating seamless Windows Server migrations.</p>
+                <p>My journey extends beyond traditional server architectures. I specialize in Bicep, the language of choice for Infrastructure as Code (IaC) in the Azure ecosystem. From architecting cloud solutions to orchestrating Windows Server migrations, my goal is to empower businesses with the latest technologies and streamlined processes.</p>
+                <p>Whether you're embarking on a cloud strategy, planning a server migration, or diving into the world of Bicep for IaC, I am here to be your trusted advisor.</p>
+            </section>
+
+            <!-- Services Section -->
+            <section class="section" id="services">
+                <div class="section__heading">
+                    <h2 class="section__title">Services</h2>
+                </div>
+                <div class="services">
+                    <div class="service">
+                        <div class="service__icon"><img src="assets/imgs/cloud.svg" alt="" width="28" height="28"></div>
+                        <div>
+                            <h3 class="service__title">Azure</h3>
+                            <p>Architect, deploy and maintain Azure infrastructures tailored to your business needs.</p>
+                        </div>
+                    </div>
+                    <div class="service">
+                        <div class="service__icon"><img src="assets/imgs/toolbox.svg" alt="" width="28" height="28"></div>
+                        <div>
+                            <h3 class="service__title">IaC &amp; CI/CD</h3>
+                            <p>Infrastructure-as-Code with Bicep using GitHub Actions or Azure DevOps Pipelines.</p>
+                        </div>
+                    </div>
+                    <div class="service">
+                        <div class="service__icon"><img src="assets/imgs/devices.svg" alt="" width="28" height="28"></div>
+                        <div>
+                            <h3 class="service__title">Microsoft 365</h3>
+                            <p>Configure, build, migrate and support companies in Microsoft 365.</p>
+                        </div>
+                    </div>
+                    <div class="service">
+                        <div class="service__icon"><img src="assets/imgs/analytics.svg" alt="" width="28" height="28"></div>
+                        <div>
+                            <h3 class="service__title">Windows Infrastructure</h3>
+                            <p>Server migrations, administration, and ongoing infrastructure management.</p>
+                        </div>
+                    </div>
+                </div>
+                <ul class="badges">
+                    <li class="badge">Azure</li>
+                    <li class="badge">Bicep</li>
+                    <li class="badge">Azure DevOps</li>
+                    <li class="badge">GitHub Actions</li>
+                    <li class="badge">Microsoft 365</li>
+                    <li class="badge">Entra ID</li>
+                    <li class="badge">Windows Server</li>
+                </ul>
+            </section>
+
+            <!-- CTA -->
+            <section class="section">
+                <div class="section__heading">
+                    <h2 class="section__title">Work together?</h2>
+                </div>
+                <p>I'm always open to discussing new projects and opportunities, from long-term engagements to short assessments, reviews and training.</p>
+                <a href="mailto:maarten@balliegus.be" class="btn btn-primary">Contact me</a>
+            </section>
+        </main>
+
+        <!-- Side column -->
+        <aside class="page__side">
+            <div class="avatar">
+                <img src="assets/imgs/man.png" alt="Maarten Balliere">
             </div>
-        </div>
-    </section>
+
+            <section class="side-section" id="contact">
+                <h2 class="side-section__title"><span>Contact</span></h2>
+                <ul class="contact">
+                    <li>
+                        <a class="contact__item" href="mailto:maarten@balliegus.be">
+                            <span class="contact__icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></span>
+                            maarten@balliegus.be
+                        </a>
+                    </li>
+                    <li>
+                        <a class="contact__item" href="tel:+32497044992">
+                            <span class="contact__icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg></span>
+                            +32 497 04 49 92
+                        </a>
+                    </li>
+                    <li>
+                        <a class="contact__item" href="https://www.linkedin.com/in/maartenballiere/" target="_blank" rel="noopener noreferrer">
+                            <span class="contact__icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></span>
+                            LinkedIn
+                        </a>
+                    </li>
+                    <li>
+                        <a class="contact__item" href="https://github.com/balliere" target="_blank" rel="noopener noreferrer">
+                            <span class="contact__icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg></span>
+                            GitHub (balliere)
+                        </a>
+                    </li>
+                    <li>
+                        <a class="contact__item" href="bio/">
+                            <span class="contact__icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span>
+                            Online CV
+                        </a>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="side-section">
+                <h2 class="side-section__title"><span>Company</span></h2>
+                <div class="company">
+                    <img src="assets/imgs/logo.svg" alt="BalLieGus Logo" width="64" height="64">
+                    <div>
+                        <strong>BalLieGus</strong><br>
+                        BE1032.061.291<br>
+                        Schoolwegel 6<br>
+                        8610 Kortemark (BE)
+                    </div>
+                </div>
+            </section>
+        </aside>
+    </div>
 
     <!-- Footer -->
     <footer class="footer">

@@ -34,7 +34,7 @@ Highlights:
     Description: Guiding medium and large enterprise clients through their cloud adoption journey, from strategy and architecture workshops to deploying and migrating workloads into well-governed Azure environments.
   - Icon: fas fa-code
     Title: Infrastructure-as-Code & CI/CD
-    Description: Designing and delivering reusable Bicep modules and CI/CD pipelines on Azure DevOps and GitHub, provided to clients on a subscription basis.
+    Description: Designing and delivering reusable Bicep modules and CI/CD pipelines on Azure DevOps and GitHub.
   - Icon: fas fa-random
     Title: Mergers & carve-outs
     Description: Leading carve-out and merger projects, from Windows Server, Active Directory, Exchange and SQL migrations to separating cloud environments.
@@ -68,7 +68,7 @@ Experience:
           - Highly customer-facing role, delivering workshops and supporting presales activities
           - Deploying and migrating resources using Bicep IaC on Azure DevOps and GitHub
           - Leading carve-outs
-          - Develop and deliver reusable Bicep modules and CI/CD pipelines provided to clients on a subscription basis
+          - Develop and deliver reusable Bicep modules and CI/CD pipelines
         Badges:
           - Azure
           - Bicep
