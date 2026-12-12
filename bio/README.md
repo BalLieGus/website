@@ -43,7 +43,7 @@ BasicInfo:
   FirstName: Maarten
   LastName: Balliere
   SubTitle: "Cloud Architect & Engineer"   # optional
-  Photo: img/avatar.png
+  Photo: img/avatar.jpg
   Contacts:
     - Icon: fas fa-envelope
       Info: <a href="mailto:you@example.com">you@example.com</a>
@@ -99,7 +99,7 @@ Icon: fas fa-users
 
 ### Updating the Avatar
 
-Replace `static/img/avatar.png` with your photo. The image is referenced by `BasicInfo.Photo` in `content.yaml`.
+Replace `static/img/avatar.jpg` with your photo. The image is referenced by `BasicInfo.Photo` in `content.yaml`.
 
 ## Build Validation
 

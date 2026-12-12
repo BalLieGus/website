@@ -2,7 +2,7 @@ BasicInfo:
   FirstName: Maarten
   LastName: Balliere
   SubTitle: "Cloud Architect & Engineer — Azure, DevOps & Infrastructure-as-Code"
-  Photo: img/avatar.png
+  Photo: img/avatar.jpg
   Contacts:
     - Icon: fas fa-envelope
       Info: <a href="mailto:maarten@balliegus.be">maarten@balliegus.be</a>
