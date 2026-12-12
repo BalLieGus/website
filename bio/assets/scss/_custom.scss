@@ -440,3 +440,15 @@
         text-decoration: underline;
     }
 }
+
+// Contact links styled like the homepage side column
+.contact__item a {
+    color: #143d22;
+    font-weight: 400;
+    text-decoration: none;
+    transition: color 0.3s ease;
+
+    &:hover {
+        color: #146b35;
+    }
+}
