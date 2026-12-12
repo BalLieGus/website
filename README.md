@@ -43,7 +43,7 @@ BasicInfo:
   FirstName: Maarten
   LastName: Balliere
   SubTitle: "Cloud Architect & Engineer"   # optional
-  Photo: /img/avatar.png
+  Photo: img/avatar.png
   Contacts:
     - Icon: fas fa-envelope
       Info: <a href="mailto:you@example.com">you@example.com</a>
@@ -111,16 +111,18 @@ This compiles the site into the `public/` directory. A zero exit code confirms t
 
 ## Deployment
 
-The `CI - Hugo Build Check` workflow builds the site on every pull request and push to `main`.
+Deployment is fully automated via GitHub Actions. On every push to `main` (and on manual `workflow_dispatch`), the workflow:
 
-`Deploy Hugo site to GitHub Pages` is **manual only** (`workflow_dispatch`). This repo is private and the BalLieGus org is on the GitHub Free plan, which doesn't allow GitHub Pages for private repositories. To publish:
+1. Checks out the repository
+2. Installs Hugo Extended
+3. Runs `hugo --minify` with the GitHub Pages base URL
+4. Deploys the built site to GitHub Pages
 
-1. Upgrade the org to GitHub Team (or make the repo public).
-2. In **Settings → Pages**, set the source to **GitHub Actions**.
-3. Optionally add a custom domain (`static/CNAME`, e.g. `bio.balliegus.be`) and set `baseURL` in `config.toml`.
-4. Re-enable the `push: branches: [main]` trigger in `.github/workflows/deploy.yml`.
+The `CI - Hugo Build Check` workflow also builds the site on every pull request.
 
-The workflow checks out the repo, installs Hugo Extended, runs `hugo --minify` and deploys `public/` to GitHub Pages.
+### Custom domain
+
+Add the domain in **Settings → Pages → Custom domain** (e.g. `bio.balliegus.be`) and create a `CNAME` DNS record pointing to `balliegus.github.io`. Also add a `static/CNAME` file containing the domain so it survives redeploys. The base URL is picked up automatically from the Pages configuration.
 
 ## Export to PDF
 

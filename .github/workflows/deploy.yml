@@ -1,8 +1,8 @@
 name: Deploy Hugo site to GitHub Pages
 
-# Manual only: GitHub Pages for a private repo needs a paid plan (GitHub Team or higher).
-# Switch back to `push: branches: [main]` once Pages is enabled.
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -25,7 +25,10 @@ jobs:
           hugo-version: "0.157.0"
           extended: true
 
-      - run: hugo --minify
+      - id: pages
+        uses: actions/configure-pages@v5
+
+      - run: hugo --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
 
       - uses: actions/upload-pages-artifact@v3
         with:
