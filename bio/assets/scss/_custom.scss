@@ -389,6 +389,9 @@
 // Fully round avatar: fixed square box instead of the theme's clip-path over a stretched image
 .avatar {
     height: auto;
+    width: auto;
+    display: flex;
+    justify-content: center;
     overflow: visible;
 
     &__container,
@@ -397,9 +400,11 @@
         left: auto;
         transform: none;
         clip-path: none;
-        width: 22rem;
-        height: 22rem;
-        margin: 0 auto;
+        width: 20rem;
+        height: 20rem;
+        max-width: 100%;
+        margin: 0;
+        flex-shrink: 0;
         border-radius: 50%;
         overflow: hidden;
     }
