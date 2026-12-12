@@ -379,3 +379,9 @@
         transform: rotate(45deg);
     }
 }
+
+// Hanging indent for experience bullets: wrapped lines align with the first line's text
+.experience__bullet {
+    list-style-position: outside;
+    margin-left: 2.2rem;
+}
