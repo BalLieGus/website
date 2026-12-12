@@ -430,3 +430,13 @@
         display: none;
     }
 }
+
+// Linked employer names look like the other employers
+.experience__company a {
+    color: inherit;
+    text-decoration: none;
+
+    &:hover {
+        text-decoration: underline;
+    }
+}
