@@ -26,8 +26,12 @@
     --shadow-sheet: 0 2px 6px rgba(0, 0, 0, 0.12), 0 8px 30px rgba(0, 0, 0, 0.08);
     --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
     --transition: 0.3s ease;
-    --container-width: 1140px;
+    --container-width: 1024px;
     --nav-height: 64px;
+    /* Same sheet geometry as the CV at /bio/ (80rem / 24rem / 1rem at 12.8px) */
+    --sheet-width: 1024px;
+    --side-width: 307px;
+    --side-inset: 13px;
 }
 
 /* Reset */
@@ -226,8 +230,10 @@ h1, h2 {
 /* Page sheet: two columns like the CV */
 .page {
     display: grid;
-    grid-template-columns: 1fr 340px;
-    max-width: var(--container-width);
+    grid-template-columns: 1fr var(--side-width);
+    column-gap: var(--side-inset);
+    padding-right: var(--side-inset);
+    max-width: var(--sheet-width);
     margin: calc(var(--nav-height) + 3rem) auto 3rem;
     background-color: var(--color-white);
     box-shadow: var(--shadow-sheet);
@@ -242,6 +248,8 @@ h1, h2 {
     background-color: var(--color-side-bg);
     color: var(--color-side-text);
     padding: 2.5rem 2rem;
+    /* Inset from the sheet edge with a soft shadow, like the CV side column */
+    box-shadow: 6px 13px 19px rgba(115, 115, 116, 0.15);
 }
 
 /* Hero */
@@ -522,6 +530,7 @@ h1, h2 {
 @media (max-width: 900px) {
     .page {
         grid-template-columns: 1fr;
+        padding-right: 0;
         margin: var(--nav-height) 0 0;
         box-shadow: none;
     }
@@ -532,6 +541,7 @@ h1, h2 {
 
     .page__side {
         padding: 2rem var(--spacing-md);
+        box-shadow: none;
     }
 
     .page__side .avatar {
